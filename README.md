@@ -4,12 +4,17 @@
 
 <br><br>
 
+![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-A855F7?style=flat-square&labelColor=0F172A)
+![Co-Engineer](https://img.shields.io/badge/Co--Engineer-Antigravity-38BDF8?style=flat-square&labelColor=0F172A)
 ![Platform](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
 ![Appwrite](https://img.shields.io/badge/Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white)
 ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white)
-![Privacy](https://img.shields.io/badge/Privacy--First-10E8A0?style=flat-square&labelColor=0F172A)
+
+<br>
+
+> Turning everyday ideas into fast, privacy-first tools through **Vibe Coding** — with **Antigravity** as my co-engineer.
 
 </div>
 
@@ -61,10 +66,11 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="left">⚡ Build Focus</h4>
-      <p>Small, purposeful software — zero bloat, snappy UI, offline-friendly whenever possible, and practical tools for everyday use.</p>
+      <h4 align="left">⚡ How I Build</h4>
+      <p><b>Vibe Coding × Antigravity</b> — I bring the ideas, taste, and real-world testing; Antigravity rides shotgun as my co-engineer to ship clean, zero-bloat software.</p>
       <p>
-        <img src="https://img.shields.io/badge/Style-Lightweight%20%26%20Fast-A855F7?style=flat-square" alt="Lightweight and Fast">
+        <img src="https://img.shields.io/badge/Workflow-Vibe%20Coding-A855F7?style=flat-square" alt="Vibe Coding">
+        <img src="https://img.shields.io/badge/Co--Engineer-Antigravity-38BDF8?style=flat-square" alt="Antigravity">
       </p>
     </td>
   </tr>
@@ -74,6 +80,6 @@
 
 <div align="center">
 
-<sub>Crafted by <b>Abhijit Ghosh</b> · Practical tools, clean interfaces, real-world reliability.</sub>
+<sub>Vibe coded by <b>Abhijit Ghosh</b> with <b>Antigravity</b> as co-engineer · Practical tools, clean interfaces, real-world reliability.</sub>
 
 </div>
