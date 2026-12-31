@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140B24"/>
+      <stop offset="100%" stop-color="#090710"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="20" y1="20" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="55%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <clipPath id="sq"><rect width="108" height="108" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#sq)">
+    <rect width="108" height="108" fill="url(#bg)"/>
+    <rect x="14" y="14" width="80" height="80" rx="20" fill="none" stroke="url(#ring)" stroke-width="1.5" stroke-opacity="0.5"/>
+    <circle cx="54" cy="54" r="26" fill="none" stroke="url(#ring)" stroke-width="5.5"/>
+    <circle cx="54" cy="54" r="11" fill="#F43F5E"/>
+    <circle cx="54" cy="54" r="11" fill="none" stroke="#FDA4AF" stroke-width="1.2" stroke-opacity="0.7"/>
+    <circle cx="76" cy="30" r="4" fill="#C084FC"/>
+  </g>
+</svg>
