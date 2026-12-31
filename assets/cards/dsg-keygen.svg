@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="110" viewBox="0 0 480 110" fill="none">
+  <defs>
+    <linearGradient id="cbg_kg" x1="0" y1="0" x2="480" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C1222"/>
+      <stop offset="100%" stop-color="#14182D"/>
+    </linearGradient>
+    <radialGradient id="cglow_kg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50 32) rotate(18) scale(210 95)">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cglow2_kg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(455 98) rotate(-15) scale(160 80)">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cborder_kg" x1="0" y1="0" x2="480" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.44"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.36"/>
+    </linearGradient>
+    <clipPath id="iconClip_kg">
+      <rect x="18" y="27" width="54" height="54" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cbg_kg)"/>
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cglow_kg)"/>
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cglow2_kg)"/>
+
+  <!-- Left icon frame -->
+  <rect x="17" y="26" width="56" height="56" rx="13" fill="#090D18" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <g clip-path="url(#iconClip_kg)">
+    <svg x="18" y="27" width="54" height="54" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="kg_bgGrad" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E131B"/>
+      <stop offset="55%" stop-color="#080A0F"/>
+      <stop offset="100%" stop-color="#111022"/>
+    </linearGradient>
+    <linearGradient id="kg_rimGrad" x1="18" y1="18" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.7"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="kg_waveGrad" x1="39" y1="71" x2="69" y2="71" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <clipPath id="kg_roundedIcon">
+      <rect x="0" y="0" width="108" height="108" rx="24" ry="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#kg_roundedIcon)">
+    <!-- Background -->
+    <rect x="0" y="0" width="108" height="108" fill="url(#kg_bgGrad)"/>
+
+    <!-- Subtle outer cyan/violet keycap rim glow -->
+    <path d="M24,18 L84,18 Q90,18 90,24 L90,84 Q90,90 84,90 L24,90 Q18,90 18,84 L18,24 Q18,18 24,18 Z"
+          fill="none" stroke="url(#kg_rimGrad)" stroke-width="1.6"/>
+
+    <!-- Keycap inner face -->
+    <path d="M27,22 L81,22 Q86,22 86,27 L86,79 Q86,84 81,84 L27,84 Q22,84 22,79 L22,27 Q22,22 27,22 Z"
+          fill="#13161E"/>
+
+    <!-- Bold geometric "D" -->
+    <path fill="#F1F5F9"
+          d="M29,36 L36,36 C41.5,36 44,39.8 44,46.5 C44,53.2 41.5,57 36,57 L29,57 Z M33.5,40 L33.5,53 L35.8,53 C38.5,53 39.5,50.8 39.5,46.5 C39.5,42.2 38.5,40 35.8,40 Z"/>
+
+    <!-- Bold geometric "S" -->
+    <path fill="#F1F5F9"
+          d="M60.2,40.3 L56.1,41.2 C55.8,40 54.8,39.2 53.3,39.2 C51.6,39.2 50.6,40 50.6,41.2 C50.6,42.4 51.5,43 53.8,43.6 L55.4,44 C59.1,44.9 61,46.8 61,50.6 C61,54.8 57.9,57.4 53.5,57.4 C49,57.4 46.1,54.9 45.7,51 L50,50.2 C50.3,52.2 51.6,53.5 53.6,53.5 C55.5,53.5 56.6,52.5 56.6,51.1 C56.6,49.8 55.6,49.1 53.2,48.5 L51.4,48 C47.9,47.1 46.2,45 46.2,41.6 C46.2,37.8 49.1,35.4 53.4,35.4 C57.3,35.4 59.7,37.4 60.2,40.3 Z"/>
+
+    <!-- Bold geometric "G" -->
+    <path fill="#F1F5F9"
+          d="M78.8,42 L74.5,42.8 C74,40.7 72.7,39.6 70.9,39.6 C68.4,39.6 67.2,42 67.2,46.5 C67.2,51.2 68.5,53.5 71.2,53.5 C73.3,53.5 74.6,52.1 74.8,49.6 L71.2,49.6 L71.2,46 L79.2,46 L79.2,57 L75.6,57 L75.3,54.8 C74.2,56.5 72.5,57.4 70.3,57.4 C65.7,57.4 62.6,53.4 62.6,46.5 C62.6,39.5 65.8,35.4 71,35.4 C75.2,35.4 78,37.8 78.8,42 Z"/>
+
+    <!-- 5-bar Cyan-to-Violet Voice Waveform -->
+    <path fill="url(#kg_waveGrad)" d="M39,69 a2,2 0 0 1 4,0 v3 a2,2 0 0 1 -4,0 z"/>
+    <path fill="url(#kg_waveGrad)" d="M45.5,65.5 a2,2 0 0 1 4,0 v10 a2,2 0 0 1 -4,0 z"/>
+    <path fill="url(#kg_waveGrad)" d="M52,62 a2,2 0 0 1 4,0 v17 a2,2 0 0 1 -4,0 z"/>
+    <path fill="url(#kg_waveGrad)" d="M58.5,66 a2,2 0 0 1 4,0 v9 a2,2 0 0 1 -4,0 z"/>
+    <path fill="url(#kg_waveGrad)" d="M65,69 a2,2 0 0 1 4,0 v3 a2,2 0 0 1 -4,0 z"/>
+  </g>
+</svg>
+  </g>
+
+  <!-- Title -->
+  <text x="86" y="32" fill="#F8FAFC" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="16.5" font-weight="700" letter-spacing="-0.2">DSG KeyGen</text>
+
+  <!-- Two-line crisp description -->
+  <text x="86" y="50.5" fill="#94A3B8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.6" font-weight="400">Private offline Android keyboard · Whisper.cpp</text>
+  <text x="86" y="66" fill="#94A3B8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.6" font-weight="400">Hinglish voice, suggestions &amp; 24h clipboard.</text>
+
+  <!-- Bottom pills -->
+  <rect x="86" y="75" width="89" height="18" rx="9.0" fill="#3DDC84" fill-opacity="0.14" stroke="#3DDC84" stroke-opacity="0.4" stroke-width="0.9"/><text x="130.5" y="87.4" text-anchor="middle" fill="#6EE7B7" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="9.8" font-weight="600">Android 9.0+</text><rect x="181" y="75" width="143" height="18" rx="9.0" fill="#22D3EE" fill-opacity="0.14" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="0.9"/><text x="252.5" y="87.4" text-anchor="middle" fill="#7DD3FC" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="9.8" font-weight="600">Offline · Whisper.cpp</text>
+
+  <g opacity="0.85"><rect x="441" y="16" width="22" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/><path d="M449 30 L455 24 M450 24 L455 24 L455 29" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+  <rect x="3" y="4" width="474" height="102" rx="14" stroke="url(#cborder_kg)" stroke-width="1.1"/>
+</svg>

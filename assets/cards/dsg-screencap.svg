@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="110" viewBox="0 0 480 110" fill="none">
+  <defs>
+    <linearGradient id="cbg_sc" x1="0" y1="0" x2="480" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C1222"/>
+      <stop offset="100%" stop-color="#14182D"/>
+    </linearGradient>
+    <radialGradient id="cglow_sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50 32) rotate(18) scale(210 95)">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cglow2_sc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(455 98) rotate(-15) scale(160 80)">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cborder_sc" x1="0" y1="0" x2="480" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.44"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0.36"/>
+    </linearGradient>
+    <clipPath id="iconClip_sc">
+      <rect x="18" y="27" width="54" height="54" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cbg_sc)"/>
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cglow_sc)"/>
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cglow2_sc)"/>
+
+  <!-- Left icon frame -->
+  <rect x="17" y="26" width="56" height="56" rx="13" fill="#090D18" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <g clip-path="url(#iconClip_sc)">
+    <svg x="18" y="27" width="54" height="54" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="sc_bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#140B24"/>
+      <stop offset="100%" stop-color="#090710"/>
+    </linearGradient>
+    <linearGradient id="sc_ring" x1="20" y1="20" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C084FC"/>
+      <stop offset="55%" stop-color="#9D4EDD"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <clipPath id="sc_sq"><rect width="108" height="108" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#sc_sq)">
+    <rect width="108" height="108" fill="url(#sc_bg)"/>
+    <rect x="14" y="14" width="80" height="80" rx="20" fill="none" stroke="url(#sc_ring)" stroke-width="1.5" stroke-opacity="0.5"/>
+    <circle cx="54" cy="54" r="26" fill="none" stroke="url(#sc_ring)" stroke-width="5.5"/>
+    <circle cx="54" cy="54" r="11" fill="#F43F5E"/>
+    <circle cx="54" cy="54" r="11" fill="none" stroke="#FDA4AF" stroke-width="1.2" stroke-opacity="0.7"/>
+    <circle cx="76" cy="30" r="4" fill="#C084FC"/>
+  </g>
+</svg>
+  </g>
+
+  <!-- Title -->
+  <text x="86" y="32" fill="#F8FAFC" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="16.5" font-weight="700" letter-spacing="-0.2">DSG ScreenCAP</text>
+
+  <!-- Two-line crisp description -->
+  <text x="86" y="50.5" fill="#94A3B8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.6" font-weight="400">Clean, lightweight screen recorder built</text>
+  <text x="86" y="66" fill="#94A3B8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.6" font-weight="400">specifically for Android 16.</text>
+
+  <!-- Bottom pills -->
+  <rect x="86" y="75" width="77" height="18" rx="9.0" fill="#3DDC84" fill-opacity="0.14" stroke="#3DDC84" stroke-opacity="0.4" stroke-width="0.9"/><text x="124.5" y="87.4" text-anchor="middle" fill="#6EE7B7" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="9.8" font-weight="600">Android 16</text><rect x="169" y="75" width="83" height="18" rx="9.0" fill="#C084FC" fill-opacity="0.14" stroke="#C084FC" stroke-opacity="0.38" stroke-width="0.9"/><text x="210.5" y="87.4" text-anchor="middle" fill="#D8B4FE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="9.8" font-weight="600">Lightweight</text>
+
+  <g opacity="0.85"><rect x="441" y="16" width="22" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/><path d="M449 30 L455 24 M450 24 L455 24 L455 29" stroke="#C084FC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+  <rect x="3" y="4" width="474" height="102" rx="14" stroke="url(#cborder_sc)" stroke-width="1.1"/>
+</svg>

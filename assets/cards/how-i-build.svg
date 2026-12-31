@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="110" viewBox="0 0 480 110" fill="none">
+  <defs>
+    <linearGradient id="cbg_hb" x1="0" y1="0" x2="480" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C1222"/>
+      <stop offset="100%" stop-color="#14182D"/>
+    </linearGradient>
+    <radialGradient id="cglow_hb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(50 32) rotate(18) scale(210 95)">
+      <stop offset="0%" stop-color="#10E8A0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10E8A0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cglow2_hb" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(455 98) rotate(-15) scale(160 80)">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cborder_hb" x1="0" y1="0" x2="480" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10E8A0" stop-opacity="0.44"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.36"/>
+    </linearGradient>
+    <clipPath id="iconClip_hb">
+      <rect x="18" y="27" width="54" height="54" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cbg_hb)"/>
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cglow_hb)"/>
+  <rect x="3" y="4" width="474" height="102" rx="14" fill="url(#cglow2_hb)"/>
+
+  <!-- Left icon frame -->
+  <rect x="17" y="26" width="56" height="56" rx="13" fill="#090D18" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1"/>
+  <g clip-path="url(#iconClip_hb)">
+    <svg x="18" y="27" width="54" height="54" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="hb_bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11182E"/>
+      <stop offset="100%" stop-color="#1A1230"/>
+    </linearGradient>
+    <linearGradient id="hb_spark" x1="28" y1="24" x2="80" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#10E8A0"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <clipPath id="hb_sq"><rect width="108" height="108" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#hb_sq)">
+    <rect width="108" height="108" fill="url(#hb_bg)"/>
+    <circle cx="54" cy="54" r="34" fill="none" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.35" stroke-dasharray="4 5"/>
+    <path d="M54 22 L60 44 L82 54 L60 64 L54 86 L48 64 L26 54 L48 44 Z" fill="url(#hb_spark)"/>
+    <circle cx="77" cy="30" r="4" fill="#C084FC"/>
+    <circle cx="31" cy="77" r="3.2" fill="#38BDF8"/>
+  </g>
+</svg>
+  </g>
+
+  <!-- Title -->
+  <text x="86" y="32" fill="#F8FAFC" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="16.5" font-weight="700" letter-spacing="-0.2">How I Build</text>
+
+  <!-- Two-line crisp description -->
+  <text x="86" y="50.5" fill="#94A3B8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.6" font-weight="400">Ideas, taste &amp; real-world testing by me;</text>
+  <text x="86" y="66" fill="#94A3B8" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.6" font-weight="400">Antigravity co-engineers zero-bloat apps.</text>
+
+  <!-- Bottom pills -->
+  <rect x="86" y="75" width="83" height="18" rx="9.0" fill="#A855F7" fill-opacity="0.16" stroke="#A855F7" stroke-opacity="0.4" stroke-width="0.9"/><text x="127.5" y="87.4" text-anchor="middle" fill="#D8B4FE" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="9.8" font-weight="600">Vibe Coding</text><rect x="175" y="75" width="161" height="18" rx="9.0" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="0.9"/><text x="255.5" y="87.4" text-anchor="middle" fill="#7DD3FC" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="9.8" font-weight="600">Co-Engineer: Antigravity</text>
+
+  <g opacity="0.85"><rect x="441" y="16" width="22" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.9"/><path d="M449 30 L455 24 M450 24 L455 24 L455 29" stroke="#10E8A0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+
+  <rect x="3" y="4" width="474" height="102" rx="14" stroke="url(#cborder_hb)" stroke-width="1.1"/>
+</svg>
