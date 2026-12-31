@@ -1,0 +1,79 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Abhijit Ghosh — Android & Windows Utilities" width="100%">
+
+<br><br>
+
+![Platform](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
+![Appwrite](https://img.shields.io/badge/Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white)
+![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat-square&logo=openwrt&logoColor=white)
+![Privacy](https://img.shields.io/badge/Privacy--First-10E8A0?style=flat-square&labelColor=0F172A)
+
+</div>
+
+---
+
+### Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="left">⌨️ <a href="https://github.com/abhijit-108/DSG_KeyGen">DSG KeyGen</a></h4>
+      <p>Private, offline-first Android keyboard powered by <b>Whisper.cpp</b> Hinglish voice-to-text, smart suggestions, emoji panel, and a 24-hour clipboard.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Android-9.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 9.0+">
+        <img src="https://img.shields.io/badge/Offline-Whisper.cpp-1E293B?style=flat-square" alt="Offline Whisper.cpp">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="left">🥛 <a href="https://github.com/abhijit-108/Kangsaboti-Dairy-Lalgora">Kangsaboti Dairy Lalgora</a></h4>
+      <p>Fast, dark &amp; light Android app for daily milk collection, FAT/SNF rate calculation, billing, thermal receipts, and <b>Appwrite Cloud</b> sync.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Android-App-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android App">
+        <img src="https://img.shields.io/badge/Cloud-Appwrite-FD366E?style=flat-square&logo=appwrite&logoColor=white" alt="Appwrite Cloud">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="left">🎥 <a href="https://github.com/abhijit-108/DSG_ScreenCAP">DSG ScreenCAP</a></h4>
+      <p>Clean, lightweight screen recorder built for <b>Android 16</b>.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Android-16-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 16">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="left">🎬 <a href="https://github.com/abhijit-108/DSG-PLayIT">DSG PLayIT</a></h4>
+      <p>Fast, minimalist Android video player — a clean MX Player alternative.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Media-Player-38BDF8?style=flat-square" alt="Media Player">
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="left">📶 <a href="https://github.com/abhijit-108/wifi-man">wifi-man</a></h4>
+      <p>Simple, clean Wi-Fi management dashboard for <b>OpenWrt</b> routers.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Router-OpenWrt-00B5E2?style=flat-square" alt="OpenWrt">
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="left">⚡ Build Focus</h4>
+      <p>Small, purposeful software — zero bloat, snappy UI, offline-friendly whenever possible, and practical tools for everyday use.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Style-Lightweight%20%26%20Fast-A855F7?style=flat-square" alt="Lightweight and Fast">
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+<sub>Crafted by <b>Abhijit Ghosh</b> · Practical tools, clean interfaces, real-world reliability.</sub>
+
+</div>
