@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="176" viewBox="0 0 960 176" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="960" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11151B"/>
+      <stop offset="52%" stop-color="#181F28"/>
+      <stop offset="100%" stop-color="#262F3B"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(808 66) scale(165 130)">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="40%" stop-color="#CBD5E1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#181F28" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonDisc" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(796 52) scale(64)">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="68%" stop-color="#DCE3EB"/>
+      <stop offset="100%" stop-color="#9CA8B8"/>
+    </radialGradient>
+    <linearGradient id="mtnFar" x1="650" y1="75" x2="650" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B4552" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#141920" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="mtnMid" x1="780" y1="68" x2="780" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D3541"/>
+      <stop offset="58%" stop-color="#1A2029"/>
+      <stop offset="100%" stop-color="#10141A"/>
+    </linearGradient>
+    <linearGradient id="mtnRidge" x1="818" y1="68" x2="880" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#768496" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#2A323D" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10141A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="leftFade" x1="0" y1="0" x2="540" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#11151B" stop-opacity="0.96"/>
+      <stop offset="68%" stop-color="#141921" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#141921" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="120" x2="0" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#CBD5E1" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#64748B" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0E1218" stop-opacity="0.45"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="6" y="1" width="948" height="174" rx="14"/>
+    </clipPath>
+    <filter id="softBlur" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="moonHalo" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Sky base -->
+    <rect x="6" y="1" width="948" height="174" fill="url(#sky)"/>
+    <rect x="6" y="1" width="948" height="174" fill="url(#moonGlow)"/>
+
+    <!-- Faint stars -->
+    <g fill="#E2E8F0">
+      <circle cx="585" cy="24" r="0.8" opacity="0.35"/>
+      <circle cx="642" cy="40" r="1.0" opacity="0.28"/>
+      <circle cx="696" cy="21" r="0.7" opacity="0.42"/>
+      <circle cx="728" cy="36" r="0.8" opacity="0.30"/>
+      <circle cx="888" cy="26" r="0.9" opacity="0.36"/>
+      <circle cx="922" cy="48" r="0.8" opacity="0.28"/>
+      <circle cx="614" cy="64" r="0.7" opacity="0.25"/>
+      <circle cx="905" cy="72" r="0.6" opacity="0.24"/>
+    </g>
+
+    <!-- Atmospheric full moon + subtle rim blur -->
+    <circle cx="808" cy="68" r="52" fill="#E2E8F0" opacity="0.22" filter="url(#moonHalo)"/>
+    <circle cx="808" cy="68" r="46" fill="url(#moonDisc)" opacity="0.94"/>
+    <!-- Subtle moon surface shading -->
+    <circle cx="792" cy="56" r="10" fill="#94A3B8" opacity="0.16"/>
+    <circle cx="822" cy="74" r="13" fill="#64748B" opacity="0.13"/>
+
+    <!-- Soft drifting mist behind peak -->
+    <ellipse cx="706" cy="96" rx="115" ry="18" fill="#CBD5E1" opacity="0.13" filter="url(#softBlur)"/>
+    <ellipse cx="892" cy="98" rx="95" ry="16" fill="#CBD5E1" opacity="0.12" filter="url(#softBlur)"/>
+
+    <!-- Far mountain range (organic multi-peak silhouette) -->
+    <path d="M420 176 L495 142 L542 151 L602 122 L648 134 L694 108 L738 128 L788 112 L846 124 L896 108 L958 136 L958 176 Z" fill="url(#mtnFar)"/>
+
+    <!-- Main dramatic alpine peak in front of moon (natural ridge profile) -->
+    <path d="M584 176 L646 146 L686 134 L720 118 L748 104 L772 95 L796 81 L818 68 L836 78 L860 93 L888 108 L912 120 L958 139 L958 176 Z" fill="url(#mtnMid)"/>
+    <!-- Moonlight highlight on right shoulder slopes -->
+    <path d="M818 68 L836 78 L860 93 L888 108 L912 120 L934 134 L886 132 L852 114 L828 96 L818 76 Z" fill="url(#mtnRidge)"/>
+    <path d="M818 68 L802 90 L786 106 L760 128 L718 152 L670 176 L806 176 L812 132 L818 68 Z" fill="#12171F" opacity="0.58"/>
+
+    <!-- Low valley mist -->
+    <ellipse cx="755" cy="148" rx="220" ry="26" fill="#CBD5E1" opacity="0.09" filter="url(#softBlur)"/>
+    <rect x="470" y="128" width="490" height="48" fill="url(#mist)"/>
+
+    <!-- Left-side smooth dark scrim so typography has perfect contrast -->
+    <rect x="6" y="1" width="540" height="174" fill="url(#leftFade)"/>
+
+    <!-- Top status pill -->
+    <rect x="36" y="19" width="186" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.07" stroke="#FFFFFF" stroke-opacity="0.20" stroke-width="0.9"/>
+    <circle cx="50" cy="31" r="4" fill="#22C55E"/>
+    <text x="61" y="34.8" fill="#E5E7EB" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="11.2" font-weight="600" letter-spacing="0.2">@abhijit-108 · Vibe Coder</text>
+
+    <!-- Subtle vertical accent bar beside name + subtitle -->
+    <rect x="34" y="54" width="2.5" height="58" rx="1.25" fill="#94A3B8" fill-opacity="0.58"/>
+
+    <!-- Name -->
+    <text x="48" y="87" fill="#FFFFFF" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="38" font-weight="800" letter-spacing="-0.6">Abhijit Ghosh</text>
+
+    <!-- Subtitle -->
+    <text x="48" y="110" fill="#CBD5E1" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="13.4" font-weight="400">Vibe coding Android apps &amp; Windows tools · Antigravity as my co-engineer</text>
+
+    <!-- 4 crisp monochrome glass chips with tiny inline icons -->
+    <rect x="48" y="128" width="104" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9"/><svg x="58" y="134" width="12" height="12" viewBox="0 0 12 12"><path d="M4.2 3L1.5 6l2.7 3M7.8 3l2.7 3-2.7 3M6.8 2.2l-1.6 7.6" fill="none" stroke="#E2E8F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/></svg><text x="74" y="143.6" fill="#E5E7EB" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.9" font-weight="600">Vibe Coding</text><rect x="162" y="128" width="168" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9"/><svg x="172" y="134" width="12" height="12" viewBox="0 0 12 12"><path d="M6 1.5L10.8 4 6 6.5 1.2 4 6 1.5zM1.2 6.5L6 9l4.8-2.5M1.2 8.7L6 11.2l4.8-2.5" fill="none" stroke="#E2E8F0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg><text x="188" y="143.6" fill="#E5E7EB" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.9" font-weight="600">Co-Engineer: Antigravity</text><rect x="340" y="128" width="104" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9"/><svg x="350" y="134" width="12" height="12" viewBox="0 0 12 12"><path d="M1.5 4.8A7.2 7.2 0 0 1 10.5 4.8M3.3 7A4.5 4.5 0 0 1 8.7 7M5.5 9.4h1" fill="none" stroke="#E2E8F0" stroke-width="1.15" stroke-linecap="round"/><path d="M2 2l8 8" stroke="#E2E8F0" stroke-width="1.1" stroke-linecap="round"/></svg><text x="366" y="143.6" fill="#E5E7EB" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.9" font-weight="600">Offline-First</text><rect x="454" y="128" width="92" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9"/><svg x="464" y="134" width="12" height="12" viewBox="0 0 12 12"><path d="M6.8 1.2L2.4 6.7h3.2L5.1 10.8l4.5-5.5H6.4l.4-4.1z" fill="#E2E8F0"/></svg><text x="480" y="143.6" fill="#E5E7EB" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif' font-size="10.9" font-weight="600">Zero Bloat</text>
+  </g>
+
+  <!-- Crisp border -->
+  <rect x="6" y="1" width="948" height="174" rx="14" stroke="#334155" stroke-opacity="0.55" stroke-width="1"/>
+</svg>
